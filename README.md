@@ -1,6 +1,6 @@
 # bunkr-dl-MASTER
 
-A set of Python scripts that scans a range of file IDs on a file-hosting site, records what it finds in a local SQLite database, and downloads the files that exist. It uses Playwright and headless Chromium to download files, and keeps progress in the database so you can stop and restart at any time.
+A set of Python scripts that scans a specified range of file IDs on a file-hosting site, records what it finds in a local SQLite database, and downloads the files that exist. It uses Playwright and headless Chromium to download files, and keeps progress in the database so you can stop and restart at any time.
 
 ## What each file does
 
@@ -30,7 +30,7 @@ playwright install chromium
 
 ## How to use it
 
-Run the steps in this order. Run all commands from the repo folder.
+Run the steps in this order. Run all commands from the repo folder via cd from admin powershell window.
 
 ### 1. Configure the scanner
 
